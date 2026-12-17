@@ -1,0 +1,13 @@
+# Compiled executable files
+*.exe
+*.o
+*.out
+
+# Build folder
+/build/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
